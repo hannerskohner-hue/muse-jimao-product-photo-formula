@@ -1,3 +1,5 @@
+"""Write the product-photo prompt formula to entry.txt."""
+
 import os
 
 TEXT = (
